@@ -9,8 +9,8 @@ Test
 * นางสาวกชมนต์ บริบูรณ์ 6609650145 Github : Nutkodchamon
 * นางสาวพรธีรา เสาวรส 6609650517 Github : Filmps-1208 
 # Problem Statement :
-อธิบายปัญหาหรือความต้องการ (จากธุรกิจ / ชุมชน / องค์กร / โครงการ) :
-ผู้ใช้และผู้มีส่วนเกี่ยวข้อง (Stakeholders) : 
+* อธิบายปัญหาหรือความต้องการ (จากธุรกิจ / ชุมชน / องค์กร / โครงการ) :
+* ผู้ใช้และผู้มีส่วนเกี่ยวข้อง (Stakeholders) : 
 # Objectives :
 # Initial Architecture Diagram Assumption & Constraints :
 # Well-Architected Analysis :
