@@ -32,5 +32,13 @@ TU Lost & Found
 * เก็บ Requirement จากผู้ใช้และเจ้าหน้าที่
 * กำหนด Use Case (แจ้งของหาย, เจอของ, ค้นหา, ติดตามสถานะ)
 * ตั้ง Success Criteria (ความเร็ว, ความปลอดภัย, ความสะดวก)
+### Phase 2: Initial Design & Architecture
+* ออกแบบระบบบน AWS
+* วาด Architecture Diagram
+* เตรียมการเชื่อมต่อกับ LINE Bot
+### Phase 3: Evaluation & Improvement
+* ตรวจสอบตาม Well-Architected Framework (Security, Reliability, Performance, Cost, Sustainability)
+* Review & Feedback จากผู้ใช้จริง
+* ปรับปรุงระบบตามข้อเสนอแนะ
 
 # Success Criteria : ฟอร์มให้คะแนน
