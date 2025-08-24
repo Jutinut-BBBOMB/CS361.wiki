@@ -24,8 +24,29 @@ TU Lost & Found
 3. แจ้งเตือนผู้ใช้
 # Initial Architecture Diagram : 
 ![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Initial%20Architecture%20Diagram(Image)/Screenshot%202025-05-26%20023229.png?raw=true)
-# Assumption & Constraints : Security ใน S3 ต่ำ , ความหน่วง Latency
-# Well-Architected Analysis :
+# Assumption & Constraints : 
+
+## Assumption
+
+* ผู้ใช้ คุ้นเคยกับ LINE มากกว่าการติดตั้งแอปใหม่ เช่น LINE OA เป็นช่องทางหลัก
+
+* ด้านข้อมูล ข้อมูลที่ส่งเข้าระบบ เช่น รายละเอียดคนหาย/เบาะแส มีความหลากหลายอ่านยากและอาจไม่ครบถ้วน → ระบบต้องรองรับการ validate ขั้นต้น
+
+* ข้อมูลมีความละเอียดอ่อน เช่น ชื่อ, เบอร์โทร, รูปภาพ → ต้องเก็บในที่ปลอดภัย เช่น DynamoDB + S3 พร้อมเข้ารหัส
+
+* ระบบเริ่มต้นด้วย AWS Free Tier เพื่อลดค่าใช้จ่าย และสเกลขึ้นได้หากมีผู้ใช้มากขึ้น
+
+* ใช้ Serverless (Lambda, DynamoDB, S3) เพื่อไม่ต้องดูแลเซิร์ฟเวอร์ ลดค่าใช้จ่ายและความซับซ้อนในการดูแล
+
+## Constraints
+
+* Security: S3 มีความเสี่ยงด้านความปลอดภัย หาก bucket เปิดกว้างเกินไป ต้องปิด public access และใช้ pre-signed URL
+
+* Latency: Lambda มีโอกาสเกิด cold start → ตอบสนองผู้ใช้ช้าในบางครั้ง
+
+* Budget: ใช้ AWS Free Tier เป็นหลัก → มีข้อจำกัดด้าน resource (เช่น DynamoDB read/write capacity, Lambda execution time)
+
+* Timeframe: เวลาพัฒนาเพียงหนึ่งเทอม → ทำให้ต้องเลือกเฉพาะฟีเจอร์ที่จำเป็นจริง ๆ ก่อน
 
 # Development/Improvement Plan : 
 ### Phase 1: Requirement & Planning
