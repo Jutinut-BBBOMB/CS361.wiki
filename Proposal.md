@@ -8,11 +8,12 @@ Test
 * นายภูริต เฟื่องฟู 6609650038 Github : PHURITfuengfu
 * นางสาวกชมนต์ บริบูรณ์ 6609650145 Github : Nutkodchamon
 * นางสาวพรธีรา เสาวรส 6609650517 Github : Filmps-1208 
-# Problem Statement :
+# Problem Statement : 
 * อธิบายปัญหาหรือความต้องการ (จากธุรกิจ / ชุมชน / องค์กร / โครงการ) :
 * ผู้ใช้และผู้มีส่วนเกี่ยวข้อง (Stakeholders) : 
 # Objectives :
 # Initial Architecture Diagram Assumption & Constraints :
+![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Initial%20Architecture%20Diagram(Image)/Screenshot%202025-05-26%20023229.png?raw=true)
 # Well-Architected Analysis :
 # Development/Improvement Plan :
 # Success Criteria : 
