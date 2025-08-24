@@ -47,7 +47,7 @@ TU Lost & Found
 * Budget: ใช้ AWS Free Tier เป็นหลัก → มีข้อจำกัดด้าน resource (เช่น DynamoDB read/write capacity, Lambda execution time)
 
 * Timeframe: เวลาพัฒนาเพียงหนึ่งเทอม → ทำให้ต้องเลือกเฉพาะฟีเจอร์ที่จำเป็นจริง ๆ ก่อน
-
+# Well-Architected Analysis:
 # Development/Improvement Plan : 
 ### Phase 1: Requirement & Planning
 * เก็บ Requirement จากผู้ใช้และเจ้าหน้าที่
