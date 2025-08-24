@@ -27,5 +27,10 @@ TU Lost & Found
 # Assumption & Constraints : Security ใน S3 ต่ำ , ความหน่วง Latency
 # Well-Architected Analysis :
 
-# Development/Improvement Plan : 1. ออกแบบระบบAws 2.สร้าง Account Bot line 3.เขียนสคิป 4. เชื่อมต่อ Aws กับ Bot Line  5.Test 0.Requirement
+# Development/Improvement Plan : 
+### Phase 1: Requirement & Planning
+* เก็บ Requirement จากผู้ใช้และเจ้าหน้าที่
+* กำหนด Use Case (แจ้งของหาย, เจอของ, ค้นหา, ติดตามสถานะ)
+* ตั้ง Success Criteria (ความเร็ว, ความปลอดภัย, ความสะดวก)
+
 # Success Criteria : ฟอร์มให้คะแนน
