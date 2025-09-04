@@ -1,1 +1,2 @@
-Welcome to the CS361 wiki!
+## TU Lost & Found Wiki 
+* [Proposal](https://github.com/Jutinut-BBBOMB/CS361/wiki/Proposal)
