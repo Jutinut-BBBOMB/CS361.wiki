@@ -40,11 +40,11 @@ Pain Point :
 * Architecture Diagram (ปรับปรุงตาม Requirement ของระบบ Lost & Found) 
 * ออกแบบ Database เบื้องต้น 
 ### A – Action (การลงมือทำ):
-- ออกแบบ Figma
-- ออกแบบ AWS Architecture
-- กำหนด Field Name ใน Database
-- สอบถาม Requirement เพิ่มเติมจากเจ้าหน้าที่หอสมุดป๋วย
-- สร้าง Account Line OA
+- ออกแบบ Figma (Operational Excellence)
+- ออกแบบ AWS Architecture (Reliability , Performance Efficiency)
+- กำหนด Field Name ใน Database (Performance Efficiency , Cost Optimization)
+- สอบถาม Requirement เพิ่มเติมจากเจ้าหน้าที่หอสมุดป๋วย (Operational Excellence)
+- สร้าง Account Line OA (Reliability , Performance Efficiency)
 ### R – Result (ผลลัพธ์):
 # รูปภาพ Figma 
 ### หน้าหลักของแชท
