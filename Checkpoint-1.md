@@ -61,7 +61,8 @@ Pain Point :
 |<img width="393" alt="iPhone 16 - หน้ารายงานพบของหาย 1" src="https://github.com/user-attachments/assets/40510f1c-a34a-42f7-b574-d7fbda1fcd44" />|<img width="393" alt="iPhone 16 - หน้ารายงานพบของหาย 2" src="https://github.com/user-attachments/assets/4779ec22-c7d3-4786-bcea-e528ae77d444" />|
 
 
-#  Architec
+#  Architecture
+![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Initial%20Architecture%20Diagram(Image)/TU%20Lost&Found%20System%20Architecture.png?raw=true)
 #  Account Line OA
 #  Field Name
 <img width="1920" height="580" alt="relational schema" src="https://github.com/user-attachments/assets/49f13689-2a3b-416f-80be-1fd9dcb67871" />
