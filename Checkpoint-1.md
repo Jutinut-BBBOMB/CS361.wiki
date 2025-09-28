@@ -56,5 +56,7 @@ Pain Point :
 #  Architec
 #  Account Line OA
 #  Field Name
+<img width="1920" height="1080" alt="relational schema" src="https://github.com/user-attachments/assets/49f13689-2a3b-416f-80be-1fd9dcb67871" />
+
 # Document Requirement
 <img width="1508" height="1119" alt="requirement" src="https://github.com/user-attachments/assets/73b961cf-b6aa-46ef-889a-10414a276bf5" />
