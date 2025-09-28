@@ -46,15 +46,15 @@ Pain Point :
 - สอบถาม Requirement เพิ่มเติมจากเจ้าหน้าที่หอสมุดป๋วย
 - สร้าง Account Line OA
 ### R – Result (ผลลัพธ์):
-- รูปภาพ Figma 
+#  รูปภาพ Figma 
 <img width="393" height="852" alt="iPhone 16 - หน้ารายงานแจ้งของหาย " src="https://github.com/user-attachments/assets/5597d9ab-9bae-49e5-8876-a97e629e11b9" /> หน้ารายงานแจ้งของหาย
 <img width="393" height="852" alt="iPhone 16 - หน้ารายงานแจ้งของหาย" src="https://github.com/user-attachments/assets/ab4810b6-2d97-4726-a755-f582dc09f1eb" /> หน้ารายงานแจ้งของหาย
 <img width="393" height="852" alt="iPhone 16 - หน้ารายงานพบของหาย" src="https://github.com/user-attachments/assets/40510f1c-a34a-42f7-b574-d7fbda1fcd44" /> หน้ารายงานพบของหาย
 <img width="393" height="852" alt="iPhone 16 - หน้ารายงานพบของหายหน้าที่2" src="https://github.com/user-attachments/assets/4779ec22-c7d3-4786-bcea-e528ae77d444" /> หน้ารายงานพบของหายหน้าที่2
 <img width="393" height="852" alt="iPhone 16 - หน้าหลักของแชท" src="https://github.com/user-attachments/assets/f0773377-23af-47b5-9b80-78998d7ce717" /> หน้าหลักของแชท
 
-- Architec
-- Account Line OA
-- Field Name
-- Document Requirement
+#  Architec
+#  Account Line OA
+#  Field Name
+# Document Requirement
 <img width="1508" height="1119" alt="requirement" src="https://github.com/user-attachments/assets/73b961cf-b6aa-46ef-889a-10414a276bf5" />
