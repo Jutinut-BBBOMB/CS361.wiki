@@ -64,6 +64,9 @@ Pain Point :
 #  Architecture
 ![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Initial%20Architecture%20Diagram(Image)/TU%20Lost&Found%20System%20Architecture.png?raw=true)
 #  Account Line OA
+<img width="1170" height="2289" alt="image" src="https://github.com/user-attachments/assets/434b8e26-f176-4ff5-8170-6328bc3d354c" />
+
+
 #  Field Name
 <img width="1920" height="580" alt="relational schema" src="https://github.com/user-attachments/assets/49f13689-2a3b-416f-80be-1fd9dcb67871" />
 
