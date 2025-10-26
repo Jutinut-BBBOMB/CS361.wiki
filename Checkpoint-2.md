@@ -85,9 +85,8 @@
 <img width="1170" height="2352" alt="image" src="https://github.com/user-attachments/assets/39853ea1-5f93-4022-a9b6-b9d98c1ef3f1" />
 <img width="847" height="826" alt="image" src="https://github.com/user-attachments/assets/134a6418-fed6-4f61-a3a5-782ba61fca9e" />
 
-
-
-
+#  Architecture
+<img width="1453" height="768" alt="Screenshot 2025-10-26 235933" src="https://github.com/user-attachments/assets/d73cc03b-b9b2-4e9f-b768-4f7bbd0a64ca" />
 
 
 
