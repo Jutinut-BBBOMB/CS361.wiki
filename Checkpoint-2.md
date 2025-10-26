@@ -30,10 +30,14 @@
 - เพิ่มเติมและปรับแก้ไข Database Table
 - แก้ไข AWS Architecture (Performance Efficiency , Cost Optimization)
 ### R – Result (ผลลัพธ์):
-**Lamda function**
+## **Lamda function**
 <img width="906" height="418" alt="image" src="https://github.com/user-attachments/assets/57eddf50-34d0-4e69-89a5-6aa4953ca5b0" />
 <img width="982" height="431" alt="image" src="https://github.com/user-attachments/assets/57fe044e-483a-4e37-abc3-df5a5a99432c" />
 <img width="634" height="488" alt="image" src="https://github.com/user-attachments/assets/59e43c2a-8556-41c8-b220-f2f5f2e63daf" />
+
+## **Data Base**
+<img width="546" height="520" alt="Screenshot 2568-10-26 at 20 55 11" src="https://github.com/user-attachments/assets/c623bcc0-b4ac-476f-8874-61cd9f85cd95" />
+
 
 
 
