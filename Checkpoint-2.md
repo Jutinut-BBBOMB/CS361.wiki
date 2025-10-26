@@ -1,1 +1,32 @@
-## Phase 2
+## Phase 2 : Initial Design & Architecture and Development 
+ระยะเวลา Process : ( 12 ตุลาคม - 26 ตุลาคม )
+* ออกแบบระบบบน AWS
+* เตรียมการเชื่อมต่อกับ LINE Bot
+* เชื่อมต่อ Line OA กับ Line Liff
+* พัฒนาหน้าเว็บสำหรับ LINE LIFF และหน้าแอดมิน
+***
+## Updated
+1. Stakeholder : นักศึกษาและแอดมิน
+2. Initial Architecture Diagram
+***
+## Progress Report
+### S – Situation (สถานการณ์):
+* แอปพลิเคชัน LINE OA สำหรับแจ้งของหาย/พบของ ต้องการ Interface ที่ใช้งานง่ายกว่าการพิมพ์แชทโต้ตอบ เพื่อให้ผู้ใช้สามารถกรอกข้อมูลและส่งรูปภาพได้อย่างสะดวก
+* กำหนดทิศทางการออกแบบ Design และ UX ให้ตรงกัน
+* ฐานข้อมูลที่รองรับการเขียนข้อมูล แจ้งของหาย/พบ และการอ่านข้อมูลที่ซับซ้อนหลายรูปแบบ เช่น แอดมินดูภาพรวม
+* Architecture Diagram ยังไม่มีส่วนของ Lambda function ในการเสิร์ชข้อมูลจากตาราง DynamoDB และ ส่วนของ S3 ที่ใช้ Deploy Website
+### T – Task (เป้าหมาย):
+* พัฒนาหน้าเว็บแอปพลิเคชัน LIFF ที่มีฟอร์มสำหรับ "แจ้งของหาย", "แจ้งเรื่องพบของ", "ค้นหาของ" และ "หน้าสำหรับแอดมิน" และ Deploy ระบบ Front-end นี้ให้พร้อมใช้งาน  
+* ออกแบบหน้าจอ Interface UI ทั้งหมดของระบบ (หน้าแจ้งของหาย, พบของ, ค้นหา, แอดมิน) ให้ใช้งานง่ายและสอดคล้องกับฟังก์ชันการทำงาน 
+* แก้ไขโครงสร้างตาราง DynamoDB ให้ตรงกับ Access Patterns
+* Architecture Diagram (ปรับปรุงตาม Requirement ของระบบ Lost & Found และมีส่วนของ Admin)
+### A – Action (การลงมือทำ):
+- เชื่อมต่อ LINE LIFF เข้ากับ LINE OA , พัฒนาหน้าเว็บ 4 หน้าด้วย HTML, CSS, และ JavaScript ตามดีไซน์ที่วางไว้ ,  Deploy Static Website on S3 (Cost Optimization , Reliability)
+- Prototype ที่สามารถคลิกโต้ตอบได้ (Operational Excellence)
+- AWS Lambda Function (Performance Efficiency , Cost Optimization)
+1. report-lost-item-function : รับข้อมูลจากฟอร์ม "แจ้งของหาย" ของ LIFF ทำการบันทึกข้อมูล Metadata ลงใน DynamoDB และอัปโหลดไฟล์รูปภาพที่แนบมาไปจัดเก็บใน S3 Bucket
+2. found_items_function : รับข้อมูลจากฟอร์ม "แจ้งเรื่องพบของ" ของ LIFF ทำการบันทึกข้อมูล Metadata ลงใน DynamoDB และอัปโหลดไฟล์รูปภาพที่แนบมาไปจัดเก็บใน S3 Bucket
+3. search-items-function : ทำหน้าที่รับคำค้นจากผู้ใช้ เพื่อค้นหาข้อมูลใน DynamoDB และส่งผลลัพธ์กลับไป
+- เพิ่มเติมและปรับแก้ไข Database Table
+- แก้ไข AWS Architecture (Performance Efficiency , Cost Optimization)
+### R – Result (ผลลัพธ์):
