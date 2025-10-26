@@ -59,6 +59,35 @@
 ## **Data Base**
 <img width="546" height="520" alt="Screenshot 2568-10-26 at 20 55 11" src="https://github.com/user-attachments/assets/c623bcc0-b4ac-476f-8874-61cd9f85cd95" />
 
+## **Front End**
+### **Found Item Form**
+* หน้าแจ้งพบของ ผู้ใช้สามารถแจ้งเรื่องพบของได้ที่หน้านี้
+<img width="463" height="875" alt="image" src="https://github.com/user-attachments/assets/3c72389f-2e5f-44b2-b618-3329b248bf13" />
+
+### **Lost Item Form**
+* หน้าแจ้งของหาย ผู้ใช้สามารถแจ้งเรื่องของหายได้ที่หน้านี้
+<img width="455" height="868" alt="image" src="https://github.com/user-attachments/assets/ad267819-d401-45df-bde7-d9fcf6fb2b7b" />
+
+### **Admin Panel**
+* หน้า Admin สามารถจัดการรายการของที่แจ้งมาได้ที่หน้านี้
+<img width="1231" height="762" alt="image" src="https://github.com/user-attachments/assets/a3ccb4e6-0ffb-46ee-9c85-7ec7608ac0c1" />
+<img width="424" height="814" alt="image" src="https://github.com/user-attachments/assets/d0e62768-5c2c-4fc8-bec0-e7d3630e0e8a" />
+
+### **Search Panel**
+* หน้า Search สามารถค้นหาของและสามารถกดไปยังหน้าแจ้งของหายได้
+<img width="981" height="908" alt="image" src="https://github.com/user-attachments/assets/e07debc2-6fa8-4add-9abb-bcc7b1f3e816" />
+<img width="372" height="793" alt="image" src="https://github.com/user-attachments/assets/56f96224-6155-483e-8849-7a9113c5e13a" />
+<img width="395" height="836" alt="image" src="https://github.com/user-attachments/assets/9d9ba767-3294-4766-9d60-2a43ce6e496c" />
+
+### **LINE LIFF Integration**
+* LINE Offial Account และ LINE LIFF สามารถใช้ได้
+<img width="800" height="950" alt="image" src="https://github.com/user-attachments/assets/83359dbb-425e-4dc4-97e9-7c8574a40d13" />
+<img width="1170" height="2352" alt="image" src="https://github.com/user-attachments/assets/39853ea1-5f93-4022-a9b6-b9d98c1ef3f1" />
+<img width="847" height="826" alt="image" src="https://github.com/user-attachments/assets/134a6418-fed6-4f61-a3a5-782ba61fca9e" />
+
+
+
+
 
 
 
