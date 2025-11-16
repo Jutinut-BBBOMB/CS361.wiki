@@ -4,7 +4,7 @@
 * Phase 2 : Initial Design & Architecture and Development >>> [Checkpoint2](https://github.com/Jutinut-BBBOMB/CS361/wiki/Checkpoint-2)
 * Phase 3: Evaluation & Improvement >>> [Final](https://github.com/Jutinut-BBBOMB/CS361/wiki/Final)
 
-# Member
+## Member
 * นายจุติณัฏฐ์ รัตนะมงคลกุล 6609650228 Github : Jutinut-BBBOMB
 * นายสุทธิพจน์ ประทุมทอง 6609650699 Github : SuttipotPrathoumthong
 * นายสุรบดี ผาสุข 6609650707 Github : surabodee-pha
