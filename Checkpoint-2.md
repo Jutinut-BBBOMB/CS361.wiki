@@ -1,5 +1,6 @@
 ## Phase 2 : Initial Design & Architecture and Development 
 ระยะเวลา Process : ( 12 ตุลาคม - 26 ตุลาคม )
+
 * ออกแบบระบบบน AWS
 * เตรียมการเชื่อมต่อกับ LINE Bot
 * เชื่อมต่อ Line OA กับ Line Liff
@@ -9,6 +10,8 @@
 1. Stakeholder : นักศึกษาและแอดมิน
 2. Initial Architecture Diagram
 ***
+## 
+![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Process/Screenshot%202025-11-16%20180317.png?raw=true)
 ## Progress Report
 ### S – Situation (สถานการณ์):
 * แอปพลิเคชัน LINE OA สำหรับแจ้งของหาย/พบของ ต้องการ Interface ที่ใช้งานง่ายกว่าการพิมพ์แชทโต้ตอบ เพื่อให้ผู้ใช้สามารถกรอกข้อมูลและส่งรูปภาพได้อย่างสะดวก
