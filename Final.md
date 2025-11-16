@@ -20,7 +20,7 @@
 - CloudWatch ใช้สำหรับ Monitor การทำงานและ Log ของ Lambda Functions
 **2. System Functions**
 - แบ่งออกเป็น Lambda Function 4 ตัว
-1. found_items_function.py
+**1. found_items_function.py**
 - Trigger : found.html
 Action : upload_image
 1. รับไฟล์รูปภาพ (Base64) จาก LIFF
@@ -31,7 +31,7 @@ Action : report_found
 2. สร้าง Case ID 
 3. ตั้งค่า status เริ่มต้นเป็น "รอรับคืน"
 4. บันทึกข้อมูลทั้งหมดลงใน DynamoDB (Table Items_TU)
-2. report-lost-item-function.py
+**2. report-lost-item-function.py**
 - Trigger : lost.html
 - Action : 
 1. รับข้อมูลจากฟอร์มทั้งหมด รวมถึง รูปภาพ (Base64) มาในครั้งเดียว 
@@ -39,7 +39,7 @@ Action : report_found
 3. สร้าง Case ID 
 4. ตั้งค่า status เริ่มต้นเป็น "แจ้งแล้ว" 
 5. บันทึกข้อมูลทั้งหมด (รวม image_url ที่เพิ่งอัปโหลด) ลงใน DynamoDB
-3. search-items-function.py
+**3. search-items-function.py**
 - Trigger : search.html เรียกใช้จาก search.html
 - Action : User Mode
 1. ทำการ Scan (ค้นหาทั้งตาราง) ใน DynamoDB 
@@ -49,7 +49,7 @@ Action : Admin Mode เรียกใช้จาก admin.html
 2. (Query GSI) หากมีการกรอง status (เช่น status='รอรับคืน') ระบบจะใช้ GSI1 เพื่อ Query ข้อมูล
 3. (Scan) หากไม่มีการกรอง status ระบบจะ Scan ทั้งตาราง
 - Output : คืนค่าเป็น JSON List ของรายการทั้งหมดที่พบ
-4. Admin_Update.py
+**4. Admin_Update.py**
 - Trigger : admin.html
 Action : change_status
 1. รับ item_id และ new_status
