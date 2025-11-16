@@ -207,6 +207,18 @@ Action : delete
 
 ***
 <!---HereRapin Lessons Learned---->
+**นายรพินทร์ นะราช**
+* พัฒนา LINEBOT เซ็ตข้อความและเชื่อมต่อกับ LINE LIFF
+* พัฒนาระบบ Frontend บน LINE LIFF พร้อมการจัดการ Authentication, Profile และการเชื่อมต่อกับ LIFF API
+* เรียนรู้การเชื่อม Google Apps Script และสร้าง REST API เพื่อทดสอบจัดการข้อมูลใน Google Sheets ก่อนให้เพื่อนในกลุ่มนำไปใช้จริงใน AWS 
+* พัฒนาฟอร์ม Validation, การอัปโหลด/บีบอัดรูปภาพ และการใช้ localStorage
+* พัฒนาส่วน Admin Panel ที่รองรับ CRUD, Filter, Search และการจัดการสถานะต่างๆ
+* เขียนให้ responsive บนทั้ง mobile/desktop พร้อม loading/error states
+* ใช้ Git/GitHub ในการทำงานร่วมกัน ตั้ง branch, commit message ให้ชัดเจน
+* พัฒนาทักษะการสื่อสารกับทีม โดยเฉพาะการอธิบายปัญหาและการปรับตาม API ที่เปลี่ยน
+* สร้าง GitHub Issues, เขียนสเปกฟีเจอร์ และแชร์สิ่งที่ได้ภายในทีม
+* ทดสอบฟีเจอร์ทั้งบนหลายอุปกรณ์และหลาย browser ก่อน deploy ผ่าน vercel
+
 ***
 ## Impact & Next Steps: ระบบนี้สามารถต่อยอดอย่างไร
 **Impact**
