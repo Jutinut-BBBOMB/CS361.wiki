@@ -36,8 +36,9 @@ Action : report_found
 - Action : 
 1. รับข้อมูลจากฟอร์มทั้งหมด รวมถึง รูปภาพ (Base64) มาในครั้งเดียว 
 2. ทำการอัปโหลดรูปภาพไปยัง S3 Bucket (tu-lostfound-pictures) ภายใน Lambda เอง 
-3. สร้าง Case ID -> ตั้งค่า status เริ่มต้นเป็น "แจ้งแล้ว" 
-4. บันทึกข้อมูลทั้งหมด (รวม image_url ที่เพิ่งอัปโหลด) ลงใน DynamoDB
+3. สร้าง Case ID 
+4. ตั้งค่า status เริ่มต้นเป็น "แจ้งแล้ว" 
+5. บันทึกข้อมูลทั้งหมด (รวม image_url ที่เพิ่งอัปโหลด) ลงใน DynamoDB
 3. search-items-function.py
 - Trigger : search.html เรียกใช้จาก search.html
 - Action : User Mode
@@ -69,12 +70,15 @@ Workflow 1 : ผู้ใช้แจ้งพบของ
 4. JS ได้รับ image_url กลับมาเก็บไว้
 5. User กรอกข้อมูลใน form จนครบ และกดยืนยัน
 6. JS เรียก found_items_function (Action : report_found) พร้อมส่งข้อมูล form + image_url
-7. Lambda function (found_items_function.py) บันทึกข้อมูลลงใน DynamoDB (ตั้งสถานะ "รอรับคืน") -> คืน Case ID ให้ผู้ใช้
+7. Lambda function (found_items_function.py) บันทึกข้อมูลลงใน DynamoDB (ตั้งสถานะ "รอรับคืน") 
+8. คืน Case ID ให้ผู้ใช้
 Workflow 2 : ผู้ใช้แจ้งของหาย
 1. User เข้าหน้า LINE LIFF (lost.html)
 2. User กรอกข้อมูลใน form และเลือกรูปภาพ
 3. JS เรียก report-lost-item-function พร้อมส่งข้อมูลทั้งหมด
-4. Lambda function (report-lost-item-function.py) ทำการ Upload รูปไปยัง S3 -> บันทึกข้อมูลลงใน DynamoDB (ตั้งสถานะ "แจ้งแล้ว") -> คืน Case ID ให้ผู้ใช้
+4. Lambda function (report-lost-item-function.py) ทำการ Upload รูปไปยัง S3 
+5. บันทึกข้อมูลลงใน DynamoDB (ตั้งสถานะ "แจ้งแล้ว") 
+6. คืน Case ID ให้ผู้ใช้
 Workflow 3 : Admin จัดการข้อมูล
 1. Admin เปิด admin.html (จาก S3 Bucket)
 2. JS เรียกใช้ search-items-function.py
@@ -83,7 +87,9 @@ Workflow 3 : Admin จัดการข้อมูล
 5. Admin กดปุ่มลบบนรายการ
 6. Admin กดปุ่ม "ลบ" (Delete) บนรายการใดรายการหนึ่ง
 7. JS เรียก Admin_Update.py (Action : delete พร้อม item_id)
-8. Lambda (Admin_Update.py) ค้นหา image_url ของรายการนั้นใน DynamoDB -> สั่งลบไฟล์รูปภาพใน S3 (ถ้ามี) -> สั่งลบรายการใน DynamoDB
+8. Lambda (Admin_Update.py) ค้นหา image_url ของรายการนั้นใน DynamoDB 
+9. สั่งลบไฟล์รูปภาพใน S3 (ถ้ามี) 
+10. สั่งลบรายการใน DynamoDB
 9. หน้า admin.html โหลดข้อมูลซ้ำ
 ## บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
 1. Operational Excellence
