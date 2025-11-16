@@ -1,39 +1,48 @@
 ## Phase 3: Evaluation & Improvement
 ## สรุป Architecture ฟังก์ชันและขั้นตอนการทํางาน ของระบบ พร้อมไดอะแกรม
 **1. System Architecture**
+
 ระบบ TU Lost & Found ถูกออกแบบโดยแบ่งการทำงานออกเป็น 2 ส่วนหลัก คือส่วนของ Line Platform สำหรับ User และ AWS Services สำหรับการประมวลผลหลังบ้าน
 * องค์ประกอบหลักของระบบ
-1. LINE Platform (ส่วน User)
+
+1.1 LINE Platform (ส่วน User)
 - ผู้ใช้ได้แก่นักศึกษาและบุคลากรเข้าถึงระบบ LINE LIFF ที่พัฒนาด้วย HTML, CSS, JavaScript ที่มีอยู่ 4 หน้าหลักได้แก่ lost.html (หน้าแจ้งของหาย), found.html (หน้าแจ้งพบของ), search.html (หน้าค้นหา) และ Admin Page (หน้าสำหรับเจ้าหน้าที่)
-2. AWS S3 Bucket (สำหรับการทำ Serverless)
+
+1.2 AWS S3 Bucket (สำหรับการทำ Serverless)
 - ใช้ในการ Host file หน้าเว็บทั้งหมด (HTML, CSS, JS) เพื่อให้ LINE LIFF และ Admin สามารถเรียกใช้หน้าเว็บเหล่านี้ได้
-3. AWS S3 Bucket (สำหรับการเก็บไฟล์รูป)
+
+1.3 AWS S3 Bucket (สำหรับการเก็บไฟล์รูป)
 - ใช้เก็บไฟล์รูปภาพ (jpg, png) ที่ User และ Admin Upload เข้ามา
-4. AWS Lambda (ส่วนของ Logic)
+
+1.4 AWS Lambda (ส่วนของ Logic)
 - ทำหน้าที่เป็น Backend API ทั้งหมดของระบบ ประมวลคำสั่งที่ส่งมาจากหน้า LINE LIFF และ Admin Page ประกอบด้วย 4 function หลัก
-5. AWS DynamoDB (NoSQL Database)
+
+1.5 AWS DynamoDB (NoSQL Database)
 - Table Name : Items_TU
 - ใช้เก็บข้อมูล Metadata ทั้งหมดของการแจ้งของหาย/พบของ
 - มีการใช้ GSI1 สำหรับการ Query ข้อมูลตาม status
-6. AWS IAM & Monitoring
+
+1.6 AWS IAM & Monitoring
 - IAM Role (Library Staff) : กำหนดสิทธิ์ให้ Lambda Function สามารถเข้าถึง DynamoDB และ S3
 - CloudWatch ใช้สำหรับ Monitor การทำงานและ Log ของ Lambda Functions
+
 **2. System Functions**
 - แบ่งออกเป็น Lambda Function 4 ตัว
 
-**1. found_items_function.py**
+**2.1 found_items_function.py**
 - Trigger : found.html
 Action : upload_image
 1. รับไฟล์รูปภาพ (Base64) จาก LIFF
 2. อัปโหลดรูปไปยัง S3 Bucket (tu-lostfound-pictures)
 3. คืน image_url (ลิงก์ของรูปภาพ) กลับไปให้ LIFF
+
 Action : report_found
 1. รับข้อมูลจากฟอร์มทั้งหมด พร้อม image_url 
 2. สร้าง Case ID 
 3. ตั้งค่า status เริ่มต้นเป็น "รอรับคืน"
 4. บันทึกข้อมูลทั้งหมดลงใน DynamoDB (Table Items_TU)
 
-**2. report-lost-item-function.py**
+**2.2 report-lost-item-function.py**
 - Trigger : lost.html
 - Action : 
 1. รับข้อมูลจากฟอร์มทั้งหมด รวมถึง รูปภาพ (Base64) มาในครั้งเดียว 
@@ -42,25 +51,28 @@ Action : report_found
 4. ตั้งค่า status เริ่มต้นเป็น "แจ้งแล้ว" 
 5. บันทึกข้อมูลทั้งหมด (รวม image_url ที่เพิ่งอัปโหลด) ลงใน DynamoDB
 
-**3. search-items-function.py**
+**2.3 search-items-function.py**
 - Trigger : search.html เรียกใช้จาก search.html
 - Action : User Mode
 1. ทำการ Scan (ค้นหาทั้งตาราง) ใน DynamoDB 
 2. กรองผลลัพธ์ (Filter) ในโค้ด Python ตาม keyword, location, date ที่ผู้ใช้กรอก
+
 Action : Admin Mode เรียกใช้จาก admin.html
 1. รับ search_mode='admin'
 2. (Query GSI) หากมีการกรอง status (เช่น status='รอรับคืน') ระบบจะใช้ GSI1 เพื่อ Query ข้อมูล
 3. (Scan) หากไม่มีการกรอง status ระบบจะ Scan ทั้งตาราง
 - Output : คืนค่าเป็น JSON List ของรายการทั้งหมดที่พบ
 
-**4. Admin_Update.py**
+**2.4 Admin_Update.py**
 - Trigger : admin.html
 Action : change_status
 1. รับ item_id และ new_status
 2. UpdateItem ใน DynamoDB เพื่ออัปเดต status
+
 Action : update
 1. รับ item_id และข้อมูลที่ต้องการแก้ไข 
 2. UpdateItem ใน DynamoDB เพื่อแก้ไขข้อมูล
+
 Action : delete
 1. รับ item_id ที่ต้องการลบ 
 2. ค้นหา image_url ของรายการนั้น 
@@ -100,37 +112,40 @@ Action : delete
 10. สั่งลบรายการใน DynamoDB
 9. หน้า admin.html โหลดข้อมูลซ้ำ
 ## บทวิเคราะห์ตาม Well Architected Framework ซึ่งมีความชัดเจน เจาะจง มีหลักฐานรองรับในการวิเคราะห์
-1. Operational Excellence
+**TU Lost&Found System Architecture**
+<img width="1447" height="850" alt="Screenshot 2025-11-16 194238" src="https://github.com/user-attachments/assets/354bb52d-dc16-4286-bb71-d5e8def63e7c" />
+
+**1. Operational Excellence**
 
 * ข้อดี : ระบบดูแลง่ายและยืดหยุ่น เพราะมีการแยกฟังก์ชัน Lambda ออกจากกันชัดเจนตามหน้าที่ทำให้การแก้ไขจุดหนึ่งไม่กระทบจุดอื่น
 
 * จุดปรับปรุง : ระบบยังขาดการแจ้งเตือนเมื่อเกิดข้อผิดพลาด เมื่อเกิดข้อผิดพลาดแล้วเจ้าหน้าที่จะทราบก็ต่อเมื่อเข้ามาดู Log เอง
 
-2. Security
+**2. Security**
 
 * ข้อดี : มีการจำกัดสิทธิ์การเข้าถึงข้อมูลของระบบผ่านการใช้ IAM Role ไม่เปิดสิทธิ์กว้างเกินไป
 
 * จุดปรับปรุง : หน้า Admin ไม่มีระบบ Login ถ้ามีคนรู้ลิงก์สามารถเข้าไปลบหรือแก้ไขข้อมูลได้ทันที
 
-3. Reliability
+**3. Reliability**
 
 * ข้อดี : ระบบรองรับคนใช้งานจำนวนมากได้พร้อมกันโดยไม่ล่มจากการใช้ Auto-scaling
 
 * จุดปรับปรุง : การทำงานบางอย่างแยกเป็น 2 ขั้นตอน เช่น อัปโหลดรูปก่อน แล้วค่อยบันทึกข้อมูล ถ้าขั้นแรกผ่านแต่ขั้นที่สองล้มเหลวอาจทำให้เกิดปัญหาขึ้นได้
 
-4. Performance Efficiency
+**4. Performance Efficiency**
 
 * ข้อดี : การค้นหาของ Admin เร็วมาก เพราะออกแบบฐานข้อมูลโดยใช้ GSI Query ทำให้ดึงข้อมูลเฉพาะที่ต้องการได้ทันที
 
 * จุดปรับปรุง : การค้นหาของผู้ใช้ทั่วไปยังไม่มีประสิทธิภาพ เพราะระบบใช้วิธี Scan ยิ่งข้อมูลเยอะจะยิ่งช้า
 
-5. Cost Optimization
+**5. Cost Optimization**
 
 * ข้อดี : จ่ายเงินตามการใช้งานจริง (Serverless Pay-as-you-go) ช่วยลดต้นทุนในช่วงเวลาที่คนใช้น้อย
 
 * จุดปรับปรุง : วิธีการค้นหาของผู้ใช้ทั่วไป (Scan) ใช้ทรัพยากรเยอะ ทำให้เสียค่าใช้จ่ายสูงกว่าที่ควรจะเป็น
 
-6. Sustainability
+**6. Sustainability**
 
 * ข้อดี : ใช้ทรัพยากรคุ้มค่า ไม่มีการเปิดคอมพิวเตอร์ทิ้งไว้
 
