@@ -161,7 +161,15 @@ Action : delete
 <!---Mai Lessons Learned---->
 ***
 <!---Aten Lessons Learned---->
-***
+**นายภูริต เฟื่องฟู**
+* ทักษะ Cloud Backend (Lambda/DynamoDB/S3)
+* ออกแบบฟังก์ชันรองรับ use case จริง
+* สร้าง-ออกแบบ Data Model, GSI และ Query บน DynamoDB
+* เทียบ Filter, Scan, Query, และ Error Handling
+* อัปโหลดภาพ S3 + การจัดการไฟล์อัตโนมัติ
+* สร้าง Search Function ยืดหยุ่นทั้งสำหรับ user/admin
+* ฝึก Best Practice coding (validate, log, timestamp, ฯลฯ)
+* มองภาพรวม การดีไซน์แบ่ง Responsiblity ใน Cloud
 <!---Aim Lessons Learned---->
 **นายสุทธิพจน์ ประทุมทอง**
 * การออกแบบให้ Upload รูปภาพบน S3 และบันทึกข้อมูลลงบน DynamoDB เป็นคนละขั้นตอนกัน อาจทำให้เกิดไฟล์ที่ไม่ได้ใช้งานถ้าขั้นตอนใดขั้นตอนหนึ่งล้มเหลว จึงควรมีระบบตรวจสอบหรือ Clean up ข้อมูล
