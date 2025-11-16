@@ -23,7 +23,7 @@ TU Lost & Found
 2. จัดการฐานข้อมูล
 3. แจ้งเตือนผู้ใช้
 # Initial Architecture Diagram : 
-![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Initial%20Architecture%20Diagram(Image)/Screenshot%202025-05-26%20023229.png?raw=true)
+![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Initial%20Architecture%20Diagram(Image)/Initial%20Architecture%20Diagram.png)
 # Assumption & Constraints : 
 
 ## Assumption
