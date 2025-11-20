@@ -152,6 +152,8 @@ Action : delete
 * จุดปรับปรุง : ควรมีระบบลบข้อมูลเก่าหรือรูปภาพที่หมดอายุทิ้งอัตโนมัติ
 ## ผลการทดสอบการนําไปใช้งานจริง (หากมีจะได้รับพิจารณา *Extra credit*)
 <!---รูปภาพแบบสอบถาม---->
+![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Requirement%20Document/IMG20251118151756.jpg?raw=true)
+![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Requirement%20Document/IMG20251118144649.jpg?raw=true)
 * หมายเหตุ: เนื่องจากช่วงที่ผ่านมาพี่แอดมินไม่สะดวกที่จะให้ลองทดสอบระบบ จึงขออนุญาตเเพิ่มผลการทดสอบการนำไปใช้จริงไว้ทีหลัง
 * [แบบประเมินความพึงพอใจของ TU Lost & Found.pdf](https://github.com/user-attachments/files/23569298/TU.Lost.Found.pdf)
 ## ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
