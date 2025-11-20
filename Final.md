@@ -156,6 +156,7 @@ Action : delete
 ![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Requirement%20Document/IMG20251118144649.jpg?raw=true)
 * หมายเหตุ: เนื่องจากช่วงที่ผ่านมาพี่แอดมินไม่สะดวกที่จะให้ลองทดสอบระบบ จึงขออนุญาตเเพิ่มผลการทดสอบการนำไปใช้จริงไว้ทีหลัง
 * [แบบประเมินความพึงพอใจของ TU Lost & Found.pdf](https://github.com/user-attachments/files/23569298/TU.Lost.Found.pdf)
+* [แบบประเมินความพึงพอใจจากผู้ใช้งานจริง.pdf](https://github.com/user-attachments/files/23653630/default.pdf)
 ## ภาพแสดงผลรวมในการทํางานจาก Github Repo Project
 <!---รูปภาพผลรวมในการทํางานจาก Github Repo Project---->
 ![alt](https://github.com/Jutinut-BBBOMB/CS361/blob/main/Process/Screenshot%202025-11-16%20235511.png?raw=true)
