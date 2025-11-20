@@ -9,7 +9,7 @@
 - ผู้ใช้ได้แก่นักศึกษาและบุคลากรเข้าถึงระบบ LINE LIFF ที่พัฒนาด้วย HTML, CSS, JavaScript ที่มีอยู่ 4 หน้าหลักได้แก่ lost.html (หน้าแจ้งของหาย), found.html (หน้าแจ้งพบของ), search.html (หน้าค้นหา) และ Admin Page (หน้าสำหรับเจ้าหน้าที่)
 
 1.2 AWS S3 Bucket (สำหรับการทำ Serverless)
-- ใช้ในการ Host file หน้าเว็บทั้งหมด (HTML, CSS, JS) เพื่อให้ LINE LIFF และ Admin สามารถเรียกใช้หน้าเว็บเหล่านี้ได้
+- ใช้ในการ Host file หน้าเว็บ (HTML, CSS, JS) เพื่อให้ Admin สามารถเรียกใช้หน้าเว็บเหล่านี้ได้
 
 1.3 AWS S3 Bucket (สำหรับการเก็บไฟล์รูป)
 - ใช้เก็บไฟล์รูปภาพ (jpg, png) ที่ User และ Admin Upload เข้ามา
